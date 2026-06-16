@@ -1,0 +1,19 @@
+{
+  "name": "osc-replay",
+  "version": "0.1.0",
+  "description": "미래운동회 땅따먹기 OSC 리플레이 플레이어 (Motive/NatNet 형태 OSC를 절차적으로 생성·송신)",
+  "type": "module",
+  "bin": {
+    "osc-replay": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js play",
+    "preview": "node src/index.js play --preview",
+    "export": "node src/index.js export recordings/default.jsonl",
+    "play:file": "node src/index.js play --in recordings/default.jsonl"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

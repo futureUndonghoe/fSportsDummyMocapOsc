@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OSC Replay 프리뷰 — 자세/각도 확인</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #14171c; color: #e6e6e6;
+           font-family: ui-monospace, monospace; display: flex; flex-direction: column;
+           align-items: center; gap: 12px; padding: 16px; }
+    #wrap { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+    canvas { background: #1c2128; border-radius: 8px; box-shadow: 0 4px 24px #0008; }
+    #hud { font-size: 13px; line-height: 1.7; min-width: 200px; }
+    .sw { display: inline-block; width: 11px; height: 11px; border-radius: 2px;
+          margin-right: 6px; vertical-align: middle; }
+    button { background: #2b313a; color: #e6e6e6; border: 1px solid #3a424d;
+             border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+    button:hover { background: #353d48; }
+    h1 { font-size: 15px; font-weight: 600; margin: 0 0 6px; }
+    .dim { color: #8a93a0; }
+  </style>
+</head>
+<body>
+  <h1>OSC Replay 프리뷰 — 자세/각도 확인 (5×5m)</h1>
+  <div id="wrap">
+    <canvas id="c" width="560" height="560"></canvas>
+    <div id="hud">
+      <div class="dim" style="margin-bottom:8px">축: <span style="color:#ff5555">X</span> / <span style="color:#55ff55">Y</span> / <span style="color:#5599ff">Z(forward)</span></div>
+      <div id="players"></div>
+      <div style="margin-top:10px" class="dim" id="time">t = 0.0s</div>
+      <div class="dim" id="phase"></div>
+    </div>
+  </div>
+  <script type="module" src="/preview.js"></script>
+</body>
+</html>
